@@ -1,68 +1,53 @@
-# Prerequisites
-*.d
+# Java build output
+*.class
+*.jar
+*.war
+*.ear
+hs_err_pid*
+replay_pid*
 
-# Compiled Object files
-*.slo
-*.lo
-*.o
-*.obj
+# Java IDE output
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
 
-# Precompiled Headers
-*.gch
-*.pch
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
 
-# Linker files
-*.ilk
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
 
-# Debugger Files
-*.pdb
-
-# Compiled Dynamic libraries
+# Go build output
+*.exe
+*.exe~
+*.dll
 *.so
 *.dylib
-*.dll
-*.so.*
-
-# Fortran module files
-*.mod
-*.smod
-
-# Compiled Static libraries
-*.lai
-*.la
-*.a
-*.lib
-
-# Executables
-*.exe
+*.test
 *.out
-*.app
+*.prof
 
-# Build directories
-[Bb]uild/
-[Bb]uild-*/
-cmake-build-*/
+# Go dependency and cache directories
+vendor/
 
-# CMake generated files
-CMakeFiles/
-CMakeCache.txt
-cmake_install.cmake
-Makefile
-install_manifest.txt
-compile_commands.json
+# Generated assignment output
+results.txt
 
-# Temporary files
+# Temporary and editor files
 *.tmp
 *.log
 *.bak
 *.swp
-
-# vcpkg
-vcpkg_installed/
-
-# debug information files
-*.dwo
-
-# test output & cache
-Testing/
-.cache/
+*~
+.DS_Store
+Thumbs.db

@@ -1,0 +1,30 @@
+Starting Java Data Processing System...
+Worker-2 started.
+Worker-1 started.
+Worker-3 started.
+Worker-3 processing Task 3
+Worker-1 processing Task 2
+Worker-2 processing Task 1
+Worker-1 completed Task 2
+Worker-1 processing Task 4
+Worker-2 completed Task 1
+Worker-2 processing Task 5
+Worker-3 completed Task 3
+Worker-3 processing Task 6
+Worker-1 completed Task 4
+Worker-1 processing Task 7
+Worker-2 completed Task 5
+Worker-2 processing Task 8
+Worker-3 completed Task 6
+Worker-3 processing Task 9
+Worker-1 completed Task 7
+Worker-1 processing Task 10
+Worker-2 completed Task 8
+Worker-2 finished.
+Worker-3 completed Task 9
+Worker-3 finished.
+Worker-1 completed Task 10
+Worker-1 finished.
+All tasks completed successfully.
+Processed tasks: 10
+Results saved to results.txt
