@@ -40,8 +40,6 @@ build/
 # Go dependency and cache directories
 vendor/
 
-# Generated assignment output
-results.txt
 
 # Temporary and editor files
 *.tmp
